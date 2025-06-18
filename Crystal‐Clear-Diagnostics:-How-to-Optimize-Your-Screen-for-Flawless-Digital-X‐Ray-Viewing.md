@@ -115,3 +115,4 @@ Related Reading for Next-Level Calibration
 https://github.com/Whitson-Rao/blogs/wiki/5-Ways-Galaxy-S24-Owners-Use-a-White%E2%80%90Screen-Utility-to-Calibrate-Their-Displays
 
 7 Modern Calibration Techniques to Boost Accuracy in 2025
+https://github.com/Whitson-Rao/blogs/wiki/7-Modern-Calibration-Techniques-to-Boost-Accuracy-in-2025
