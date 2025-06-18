@@ -62,7 +62,7 @@ Daily Quick Check (2 minutes)
 
 * White Uniformity: Full-screen white using WhiteScreen.vip—scan for dark patches or flicker.
 
-* Grayscale Ramp: Launch a quick five-step gradient from WhiteScreen.tools—ensure you can differentiate each band.
+* Grayscale Ramp: Launch a quick five-step gradient to ensure you can differentiate each band.
 
 Monthly Deep Dive (15–20 minutes)
 
@@ -99,13 +99,11 @@ Standardize protocols across your department:
 
 * Share calibration schedules and software settings.
 
-* Use a central document or intranet page linking to WhiteScreen.vip and WhiteScreen.tools.
-
 * Encourage peer reviews—rotate QC duties so multiple eyes confirm consistency.
 
 ### Conclusion 
 
-Optimizing your screen for digital X-ray viewing is a blend of art and science. With the right settings, a controlled environment, and quick reference tools like WhiteScreen.vip and WhiteScreen.tools, you can elevate diagnostic accuracy and reduce eye strain—all without expensive new hardware.
+Optimizing your screen for digital X-ray viewing is a blend of art and science. With the right settings, a controlled environment, and quick reference tools, you can elevate diagnostic accuracy and reduce eye strain—all without expensive new hardware.
 
 Which calibration tip will you adopt first?
 Drop a comment below with your experiences, challenges, or additional best practices. Let’s build a community of flawless digital imaging—one pixel at a time!
