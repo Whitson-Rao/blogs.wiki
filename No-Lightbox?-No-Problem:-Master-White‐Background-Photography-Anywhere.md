@@ -161,8 +161,6 @@ Related Reading
 [Why Your Monitor’s Calibration Could Be the Secret to Bigger, Brighter Ideas](https://medium.com/@whitsonrao/why-your-monitors-calibration-could-be-the-secret-to-bigger-brighter-ideas-c4b1a4d33b63)
 
 
-
-Why Your Screen Settings Are Costing You 30% of Creativity
  
 [Why 87% of Designers Still Rely on White Screens for Calibration](https://medium.com/@whitsonrao/why-87-of-designers-still-rely-on-white-screens-for-calibration-f90956e2a77f)
 
