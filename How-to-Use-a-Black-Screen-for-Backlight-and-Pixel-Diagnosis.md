@@ -1,6 +1,6 @@
 Your display might be hiding problems you can't see during normal use. Backlight bleed, dead pixels, and uniformity issues only become visible under specific testing conditions. Professional technicians rely on solid black screens to reveal these defects because they create the perfect environment for comprehensive display diagnosis.
 
-Why Black Screen Testing Works
+## Why Black Screen Testing Works
 
 A pure black background eliminates [visual distractions](https://surnet.net/visual-distractions/) and forces your display to show its true performance characteristics. Unlike colorful websites or videos, black screens reveal:
 Backlight bleeding around edges and corners
@@ -9,13 +9,13 @@ Color temperature variations across the screen
 Brightness inconsistencies that affect viewing quality
 This testing method is used by manufacturers, repair technicians, and quality control specialists worldwide.
 
-Setting Up Your Diagnostic Environment
+## Setting Up Your Diagnostic Environment
 
 Navigate to blackscreen.onl to access a clean, distraction-free testing environment. Close other browser tabs and applications to ensure your system resources focus entirely on rendering the test pattern.
 Dim your room lights completely or test in darkness for maximum sensitivity. Ambient light can mask subtle defects that become obvious in proper testing conditions. For the most accurate results, professional creators understand that[ controlling ambient light](https://github.com/Whitson-Rao/blogs/wiki/Professional-Creators-Use-This-Setup-to-Control-Ambient-Light) is crucial for proper display evaluation.
 Allow 30-60 seconds for your eyes to adjust to the darkness. This adaptation period significantly increases your ability to detect minor irregularities.
 
-Systematic Inspection Process
+## Systematic Inspection Process
 
 Start from one corner and work methodically across the entire screen surface. Don't rush this process - thorough examination takes 2-3 minutes for most displays.
 Launch blackscreen.onl in fullscreen mode to eliminate browser interface elements that could interfere with testing. Look for:
