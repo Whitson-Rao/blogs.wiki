@@ -1,4 +1,4 @@
-[AMOLED ](https://en.wikipedia.org/wiki/AMOLED#:~:text=AMOLED%20(active%2Dmatrix%20organic%20light,behind%20the%20addressing%20of%20pixels.)burn-in can slash your phone's resale value by hundreds of dollars, but most users don't notice it until it's severe. Professional phone repair technicians use a simple dark display test that reveals even minor burn-in patterns in under two minutes - and this technique works on any AMOLED device.
+AMOLED. burn-in can slash your phone's resale value by hundreds of dollars, but most users don't notice it until it's severe. Professional phone repair technicians use a simple dark display test that reveals even minor burn-in patterns in under two minutes - and this technique works on any AMOLED device.
 
 ## Why AMOLED Burn-In Happens So Quickly
 
